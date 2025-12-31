@@ -14,26 +14,61 @@ const domine = Domine({
 });
 
 export const metadata: Metadata = {
-    metadataBase: new URL("https://prompt2app.prebuiltui.com"),
+    metadataBase: new URL("https://kabooraenterprise.com"), 
     title: {
-        default: "Build custom apps with AI - PrebuiltUI",
-        template: "%s | Prompt2App - PrebuiltUI",
+        default: "Kaboora Enterprise - Custom Web Development & AI Solutions",
+        template: "%s | Kaboora Enterprise",
     },
-
     description:
-        "Turn your ideas into production-ready web apps using AI. No code, no design skills needed — just describe what you want and launch instantly.",
-
-    keywords: ["AI app builder", "no code app builder", "build apps with AI", "SaaS landing page", "AI website generator", "AI startup builder",],
+        "Custom web platforms and AI automation built for your business. We solve real problems with smart technology—no templates, no delays, just results that scale.",
+    keywords: [
+        "custom web development",
+        "AI automation solutions",
+        "business automation",
+        "web development agency",
+        "AI integration",
+        "custom web platforms",
+        "workflow automation",
+        "system integration",
+        "AI-powered web apps",
+        "business process automation"
+    ],
     appleWebApp: {
-        title: "Prompt2App",
+        title: "Kaboora Enterprise",
     },
     openGraph: {
-        title: "Build custom apps with AI",
+        title: "Kaboora Enterprise - Smart Web Solutions & AI Automation",
         description:
-            "Create custom web apps by describing your idea in plain English. Launch faster with an AI-powered no-code builder.",
-        url: "https://prompt2app.prebuiltui.com",
-        siteName: "Build custom apps with AI",
+            "We build custom web platforms and intelligent automation that save time, cut costs, and scale with your business. Real solutions. Real results.",
+        url: "https://kabooraenterprise.com", 
+        siteName: "Kaboora Enterprise",
         type: "website",
+        images: [
+            {
+                url: "/og-image.jpg", // Add your Open Graph image
+                width: 1200,
+                height: 630,
+                alt: "Kaboora Enterprise - Custom Web Development & AI Solutions",
+            },
+        ],
+    },
+    twitter: {
+        card: "summary_large_image",
+        title: "Kaboora Enterprise - Smart Web Solutions & AI Automation",
+        description:
+            "Custom web platforms and AI automation that deliver real business results. No templates. No endless timelines.",
+        images: ["/og-image.jpg"], // Same image as Open Graph
+    },
+    robots: {
+        index: true,
+        follow: true,
+        googleBot: {
+            index: true,
+            follow: true,
+            "max-video-preview": -1,
+            "max-image-preview": "large",
+            "max-snippet": -1,
+        },
     },
 };
 
