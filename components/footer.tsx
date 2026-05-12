@@ -34,9 +34,9 @@ export default function Footer() {
                     </div>
                 </div>
                 <div>
-                    <h2 className="font-semibold text-gray-800 mb-5">Stay Ahead of the Curve</h2>
+                    <h2 className="font-semibold text-gray-800 mb-5">Email</h2>
                     <div className="text-sm space-y-6 max-w-sm">
-                        <p>Get insights on web development, AI automation, and digital transformation delivered to your inbox monthly.</p>
+                        <p>misbahmalik@kabooraenterprise.com</p>
                         <div className="flex items-center">
                             <input className="rounded-l-md bg-gray-100 outline-none w-full max-w-64 h-11 px-3" type="email" placeholder="Enter your email" />
                             <button className="bg-linear-to-b from-gray-600 to-gray-800 hover:from-gray-700 hover:to-gray-900 transition px-4 h-11 text-white rounded-r-md">Subscribe</button>
